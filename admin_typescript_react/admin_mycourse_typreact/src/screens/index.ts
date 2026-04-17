@@ -1,0 +1,7 @@
+export { default as Dashboard } from "./dashboardscreen/Dashboard"
+export { default as Categorie } from "./categoriescreen/Categorie"
+export { default as Commande } from "./commandescreen/Commande"
+export { default as ErrorPage } from "./errorscreen/Error"
+export { default as Login } from "./loginscreen/Login"
+export { default as Product } from "./productscreen/Product"
+export { default as Rayon } from "./rayonscreen/Rayon"
